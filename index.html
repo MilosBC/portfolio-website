@@ -5,24 +5,28 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>portfolio-website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
   </head>
-  <body>
+  <body class="bg-brand-card text-brand-text font-primary">
 
-    <header>
-      <nav>
+    <header class="bg-brand-bg p-10 ">
+      <nav class="flex flex-row justify-center items-center gap-90">
         <div>
-          <h1>MS.dev</h1>
+          <a href="#" class="font-secondary uppercase font-bold text-xl">MS<span class="text-brand-accent">.dev</span></a>
         </div>
         <div>
-          <ul>
-          <li><a href="">Services</a></li>
-          <li><a href="">Technologies</a></li>
-          <li><a href="">Projects</a></li>
-          <li><a href="">About</a></li>
+          <ul class="flex flex-row gap-15 text-brand-muted ">
+          <li><a href="" class="hover:text-brand-accent">Services</a></li>
+          <li><a href="" class="hover:text-brand-accent">Technologies</a></li>
+          <li><a href="" class="hover:text-brand-accent">Projects</a></li>
+          <li><a href="" class="hover:text-brand-accent">About</a></li>
         </ul>
       </div>
         <div>
-          <button>Contact Me</button>
+          <button class="border-brand-accent border-1 px-4 py-2 rounded-2xl text-brand-accent hover:bg-brand-border font-bold cursor-pointer">Contact Me</button>
         </div>
       </nav>
     </header>
@@ -31,7 +35,7 @@
 
       <section>
         <div>
-          <div>Available for new projects</div>
+          <div class=" border-brand-accent border-1 ">Available for new projects</div>
           <h1>Hi, I'm Miloš Stefanov.<br> Web Developer</h1>
           <p>Crafting high-converting WordPress platforms and clean custom frontend solutions built for performance, security, and growth</p>
           <div>
