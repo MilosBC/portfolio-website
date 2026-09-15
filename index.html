@@ -12,10 +12,10 @@
   </head>
   <body class="bg-brand-card text-brand-text font-primary">
 
-    <header class="bg-brand-bg p-10 ">
+    <header class="bg-brand-bg py-[15px] px-[20px] fixed top-0 left-0 w-full ">
       <nav class="flex flex-row justify-center items-center gap-90">
         <div>
-          <a href="#" class="font-secondary uppercase font-bold text-xl">MS<span class="text-brand-accent">.dev</span></a>
+          <a href="#" class="font-secondary uppercase font-bold text-xl">MS<span class="text-brand-accent lowercase">.dev</span></a>
         </div>
         <div>
           <ul class="flex flex-row gap-15 text-brand-muted ">
@@ -26,21 +26,22 @@
         </ul>
       </div>
         <div>
-          <button class="border-brand-accent border-1 px-4 py-2 rounded-2xl text-brand-accent hover:bg-brand-border font-bold cursor-pointer">Contact Me</button>
+          <button class="border-brand-accent/30 border-1 px-4 py-2 rounded-full text-brand-accent  hover:bg-brand-border text-xs font-bold font-secondary cursor-pointer">Contact Me</button>
         </div>
       </nav>
     </header>
 
     <main>
 
-      <section>
-        <div>
-          <div class=" border-brand-accent border-1 ">Available for new projects</div>
-          <h1>Hi, I'm Miloš Stefanov.<br> Web Developer</h1>
-          <p>Crafting high-converting WordPress platforms and clean custom frontend solutions built for performance, security, and growth</p>
-          <div>
-            <button>View Projects</button>
-            <button>Let's Talk</button>
+      <section class="flex flex-row pt-[300px]">
+        <div class="flex flex-col items-center">
+          <div class=" border-brand-accent/30 border-1  px-4 py-2 text-brand-accent text-xs rounded-full font-bold font-secondary inline-flex items-center gap-2  "><span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>Available for new projects</div>
+          <h1 class="mt-[20px] text-5xl font-bold">Hi, I'm Miloš Stefanov.</h1>
+          <h2 class="text-5xl font-bold mb-[20px] text-gradient ">Web Developer</h2>
+          <p class="text-xl text-brand-muted w-[58%] mb-[20px] text-center">Crafting high-converting WordPress platforms and clean custom front-end solutions built for performance, security, and growth.</p>
+          <div class="flex flex-row gap-10 ">
+            <button class="bg-linear-to-r from-brand-accent to-brand-purple hover:border-brand-accent/30 px-8 py-4 rounded-xl font-bold text-brand-bg cursor-pointer">View Projects</button>
+            <button class="px-8 py-4 rounded-xl font-bold bg-brand-border border-brand-muted/30 border-1 hover:border-brand-accent/30 cursor-pointer   ">Let's Talk</button>
 
           </div>
         </div>
