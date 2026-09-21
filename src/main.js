@@ -1,2 +1,80 @@
 import './style.css'
+import { tsParticles } from "@tsparticles/engine";
+import { loadSlim } from "@tsparticles/slim";
 
+async function initParticles() {
+  await loadSlim(tsParticles);
+
+  await tsParticles.load({
+    id: "tsparticles",
+    options: {
+        fullScreen: { 
+            enable: false // OVO ZAKLJUČAVA PARTICLES UNUTAR TRENUTNOG DIV-A
+          },
+      fpsLimit: 120,
+      background: {
+        color: "#0a0d14",
+      },
+      particles: {
+        links: {
+          enable: true,
+          distance: 300, // Povećano sa 150 na 200 — linije ostaju stalno spojene čak i kad se tačke udalje
+          color: "#38bdf8", // Tvoja cijan boja
+          opacity: 0.4,
+          width: 1,
+          triangles: {
+            enable: false // POTPUNO ISKLJUČENI TROUGLOVI
+          }
+        },
+        number: {
+          density: {
+            enable: true,
+            area: 700, // Smanjen area — veća gustina tačaka na ekranu
+          },
+          value: 80, // Dovoljno tačaka da mreža nikad ne puca
+        },
+        color: {
+          value: ["#38bdf8", "#8b5cf6"],
+        },
+        shape: {
+          type: "circle",
+        },
+        opacity: {
+          value: { min: 0.2, max: 0.6 },
+        },
+        size: {
+          value: { min: 1, max: 3 },
+        },
+        move: {
+          enable: true,
+          speed: 1, // Malo sporije kretanje osigurava stabilniju i elegantniju mrežu
+          direction: "none",
+          random: false,
+          straight: false,
+          outModes: {
+            default: "out",
+          },
+        },
+      },
+      interactivity: {
+        events: {
+          onHover: {
+            enable: true,
+            mode: "grab",
+          },
+        },
+        modes: {
+          grab: {
+            distance: 180,
+            links: {
+              opacity: 0.7,
+            },
+          },
+        },
+      },
+      detectRetina: true,
+    },
+  });
+}
+
+initParticles();
