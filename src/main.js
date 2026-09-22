@@ -1,6 +1,7 @@
 import './style.css'
 import { tsParticles } from "@tsparticles/engine";
 import { loadSlim } from "@tsparticles/slim";
+import Typed from 'typed.js';
 
 async function initParticles() {
   await loadSlim(tsParticles);
@@ -78,3 +79,14 @@ async function initParticles() {
 }
 
 initParticles();
+
+const typed = new Typed('#typed-element', {
+  strings: ['WordPress', 'Front-End'],
+  typeSpeed: 70,       // Brzina kucanja (u ms)
+  backSpeed: 70,       // Brzina brisanja
+  backDelay: 2000,     // Pauza od 2 sekunde dok je reč kompletno ispisana
+  startDelay: 300,     // Blaga pauza pre početka kucanja
+  loop: true,          // Ponavlja se beskonačno
+  showCursor: true,    // Prikazuje kursor
+  cursorChar: '|',     // Karakter za kursor
+});
