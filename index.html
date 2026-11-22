@@ -283,13 +283,14 @@
             </div>
           </div>
           <div class="bg-brand-border px-5 py-10 rounded-3xl border border-brand-muted/30 hover:border-brand-accent/30">
-            <form method="post" class="flex flex-col">
+            <form method="POST" action="https://api.web3forms.com/submit" class="flex flex-col">
+              <input type="hidden" name="access_key" value="20fa53c1-f8b3-485a-b211-c97bce57e492">
               <label for="name" class="text-brand-muted mt-7 font-secondary uppercase ">Your name</label>
-              <input type="text" id="name" placeholder="John Doe" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2">
+              <input type="text" id="name" name="name" placeholder="John Doe" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2" required>
               <label for="name" class="text-brand-muted mt-7 font-secondary uppercase">Your email</label>
-              <input type="text" id="email" placeholder="john@example.com" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2">
+              <input type="text" id="email" name="email" placeholder="john@example.com" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2" required>
               <label for="message" class="text-brand-muted mt-7 font-secondary uppercase">Your message</label>
-              <textarea name="message" id="message" placeholder="Tell me about your project..." cols="80" rows="7" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2"  ></textarea>
+              <textarea name="message" id="message" name="message" placeholder="Tell me about your project..." cols="80" rows="7" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2" required  ></textarea>
               <button type="submit" class="bg-linear-to-r from-brand-accent to-brand-purple hover:opacity-90 px-8 py-4 rounded-xl font-bold text-brand-bg mt-7 cursor-pointer ">Send message</button>
             </form>
           </div>
