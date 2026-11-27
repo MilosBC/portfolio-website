@@ -90,3 +90,23 @@ const typed = new Typed('#typed-element', {
   showCursor: true,    // Prikazuje kursor
   cursorChar: '|',     // Karakter za kursor
 });
+
+/* Observer logic*/
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.remove('opacity-0', 'translate-y-8');
+        entry.target.classList.add('opacity-100', 'translate-y-0');
+        // Prestani da pratiš element nakon što se jednom pojavi
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  {
+    threshold: 0.20, 
+  }
+);
+
+document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
