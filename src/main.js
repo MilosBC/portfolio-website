@@ -3,6 +3,8 @@ import { tsParticles } from "@tsparticles/engine";
 import { loadSlim } from "@tsparticles/slim";
 import Typed from 'typed.js';
 
+/* Particle load */
+
 async function initParticles() {
   await loadSlim(tsParticles);
 
@@ -90,6 +92,14 @@ const typed = new Typed('#typed-element', {
   showCursor: true,    // Prikazuje kursor
   cursorChar: '|',     // Karakter za kursor
 });
+
+/* Date load logic */
+
+document.addEventListener('DOMContentLoaded', ()=> {
+  const date = document.querySelector('.date');
+  const d = new Date();
+  date.textContent = d.getFullYear();
+})
 
 /* Observer logic*/
 
