@@ -120,3 +120,76 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+/* Hamburger menu */
+
+// !hamburgerMenu.contains(e.target))
+
+
+
+const hamburgerIcon = document.querySelector('.hamburger-icon');
+const hamburgerMenu = document.querySelector('.hamburger-menu');
+let isOpen = false;
+
+
+//!hamburgerMenu.contains(e.target)
+
+document.addEventListener('click', e=> {
+  const bigTablet = window.matchMedia('(max-width: 1024px)');
+  const smallTablet = window.matchMedia('(max-width: 768px)');
+  const bigPhone = window.matchMedia('(max-width: 425px)');
+  const mediumPhone = window.matchMedia('(max-width: 375px)');
+  const smallPhone = window.matchMedia('(max-width: 320px)');
+
+
+
+  if ((e.target === hamburgerIcon) && (!isOpen)) {
+
+
+   
+      /* max-[426px]:hidden*/
+      hamburgerMenu.classList.remove('lg:hidden');
+      hamburgerMenu.classList.remove('md:hidden');
+      hamburgerMenu.classList.remove('max-[426px]:hidden');
+    
+     
+   
+    isOpen = true;
+    
+    
+  }  else if (e.target !== hamburgerIcon || ((e.target === hamburgerIcon) && (isOpen))) {
+   
+      hamburgerMenu.classList.add('lg:hidden');
+      hamburgerMenu.classList.add('md:hidden');
+      hamburgerMenu.classList.add('max-[426px]:hidden');
+    
+      
+    
+      isOpen = false;
+    
+  
+
+  }
+})
+/*hamburgerIcon.addEventListener('click', ()=> {
+  
+
+  const bigTablet = window.matchMedia('(max-width: 1024px)');
+  const smallTablet = window.matchMedia('(max-width: 768px)');
+  const bigPhone = window.matchMedia('(max-width: 425px)');
+  const mediumPhone = window.matchMedia('(max-width: 375px)');
+  const smallPhone = window.matchMedia('(max-width: 320px)');
+
+  if (bigTablet && !isOpen) {
+    alert('HALO!');
+    hamburgerMenu.classList.remove('lg:hidden');
+    isOpen = true;
+  } else if (bigTablet && isOpen) {
+   
+    alert('HALO HALO!');
+    hamburgerMenu.classList.add('lg:hidden');
+    isOpen = false;
+  }
+
+
+}) */
