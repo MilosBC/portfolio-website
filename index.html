@@ -29,7 +29,7 @@
         <i class="fa-solid fa-bars text-xl text-brand-accent xl:!hidden hamburger-icon"></i>
       </div>
         <div class="flex  max-[426px]:hidden md:hidden lg:hidden xl:flex">
-          <a href="#contact"><button class="border-brand-accent/30 border-1 px-4 py-2 rounded-full text-brand-accent  hover:bg-brand-border text-xs font-bold font-secondary cursor-pointer">Contact Me</button></a>
+         <button type="button" onclick="document.getElementById('contact').scrollIntoView();" class="border-brand-accent/30 border-1 px-4 py-2 rounded-full text-brand-accent  hover:bg-brand-border text-xs font-bold font-secondary cursor-pointer">Contact Me</button>
         </div>
 
      
@@ -76,12 +76,12 @@
               </p>
       
               <div class="flex flex-row gap-8">
-               <a href="#projects"> <button class="bg-linear-to-r from-brand-accent to-brand-purple hover:opacity-90 px-8 py-4 max-[376px]:px-5 max-[321px]:text-sm max-[321px]:px-2 rounded-xl font-bold text-brand-bg cursor-pointer transition-all hover:-translate-y-1 transition-all duration-300 ease-out">
+                <button type="button" onclick="document.getElementById('projects').scrollIntoView();" class="bg-linear-to-r from-brand-accent to-brand-purple hover:opacity-90 px-8 py-4 max-[376px]:px-5 max-[321px]:text-sm max-[321px]:px-2 rounded-xl font-bold text-brand-bg cursor-pointer transition-all hover:-translate-y-1 duration-300 ease-out">
                   View Projects
-                </button></a>
-                <a href="./resume/CV.pdf" target="_blank" rel="noopener noreferrer"> <button class="px-8 py-4 max-[321px]:text-sm max-[321px]:px-2 rounded-xl font-bold bg-brand-border border-brand-muted/30 border-1 hover:border-brand-accent/30 cursor-pointer transition-all hover:-translate-y-1">
+                </button>
+                 <button id="resume-button" type="button" class="px-8 py-4 max-[321px]:text-sm max-[321px]:px-2 rounded-xl font-bold bg-brand-border border-brand-muted/30 border-1 hover:border-brand-accent/30 cursor-pointer transition-all hover:-translate-y-1">
                   View Resume
-                </button></a>
+                </button>
               </div>
             </div>
       
@@ -274,7 +274,7 @@
           <p class="text-brand-accent  uppercase tracking-widest font-secondary font-bold text-xs">Background</p>
           <h2 class="font-bold text-3xl">About Me</h2>
         </div>
-          <p class="text-brand-muted mt-7 max-[321px]:text-center max-[426px]:text-center md:text-center lg:text-center xl:text-left">Hi, I'm <strong class="text-brand-text">Miloš Stefanov</strong>, a web developer based in Serbia. I combine technical skills with a solid understanding of business dynamics to build web solutions that don't just look good, but drive real growth and high conversions. When working with clients, my goal is simple and straightforward - I want to turn client requirements into fast, secure, and intuitive web experiences. <br> <br>My main focus is on delivering custom WordPress websites and tailored frontend interfaces. Whether it's optimizing loading speeds, scaling functionality or building clean UI layouts using only HTML, CSS, JavaScript, and Tailwind CSS, I ensure that every project is built with precision and reliability. <br><br>  All of my solutions are built with SEO in mind. I don't want my clients to have a website that just stands on the internet with no purpose whatsoever, I want them to have a site that their visitors can find and that the Google algorithm will push to the top. I always ensure that meta tags and descriptions, as well as the site content are all in line with the latest SEO standards so that the website can perfrom from day one. <br><br> Driven by continous growth, I'm constantly expanding my technical kills towards full-stack software development. My goal is to build full-stack applications that solve difficult, real-world problems while maintaining a clean UI and user-friendly approach.  </p>
+          <p class="text-brand-muted mt-7 max-[321px]:text-center max-[426px]:text-center md:text-center lg:text-center xl:text-left">Hi, I'm <strong class="text-brand-text">Miloš Stefanov</strong>, a web developer based in Serbia. I combine technical skills with a solid understanding of business dynamics to build web solutions that don't just look good, but drive real growth and high conversions. When working with clients, my goal is simple and straightforward - I want to turn client requirements into fast, secure, and intuitive web experiences.<br><br>My main focus is on delivering custom WordPress websites and tailored frontend interfaces. Whether it's optimizing loading speeds, scaling functionality, or building clean UI layouts using HTML, CSS, JavaScript, and Tailwind CSS, I ensure that every project is built with precision and reliability.<br><br>All of my solutions are built with SEO in mind. I don't want my clients to have a website that just stands on the internet with no purpose whatsoever, I want them to have a site that their visitors can find and that is built to rank well on Google. I always ensure that meta tags and descriptions, as well as the site content, are all in line with the latest SEO standards so that the website can perform from day one.<br><br>Driven by continuous growth, I'm constantly expanding my technical skills toward full-stack software development. My goal is to build full-stack applications that solve difficult, real-world problems while maintaining a clean UI and user-friendly approach.  </p>
         </div>
       </div>
       </div>
@@ -317,7 +317,7 @@
               <label for="name" class="text-brand-muted mt-7 font-secondary uppercase">Your email</label>
               <input type="text" id="email" name="email" placeholder="john@example.com" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2 font-primary" required>
               <label for="message" class="text-brand-muted mt-7 font-secondary uppercase">Your message</label>
-              <textarea name="message" id="message" name="message" placeholder="Tell me about your project..." cols="80" rows="7" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2" required  ></textarea>
+              <textarea id="message" name="message" placeholder="Tell me about your project..." cols="80" rows="7" class="bg-brand-card px-3 py-3 placeholder-brand-muted rounded-2xl mt-2" required  ></textarea>
               <button type="submit" class="bg-linear-to-r from-brand-accent to-brand-purple hover:opacity-90 px-8 py-4 max-[321px]:text-sm max-[321px]:px-2 rounded-xl font-bold text-brand-bg mt-7 cursor-pointer ">Send message</button>
             </form>
           </div>
@@ -329,8 +329,9 @@
     <footer class="py-5">
       <div class="container mx-auto px-7 max-w-7xl">
       <p class="text-center text-brand-muted font-secondary">&copy; <span class="date"></span> Miloš Stefanov</p>
-     </footer>
     </div>
+     </footer>
+    
    
     
     <script type="module" src="/src/main.js"></script>
