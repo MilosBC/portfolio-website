@@ -165,5 +165,5 @@ document.addEventListener('click', e=> {
 
 
 document.getElementById("resume-button").addEventListener("click", ()=> {
-  window.open("public/CV.pdf", "_blank", "noopener,noreferrer");
+  window.open("CV.pdf", "_blank", "noopener,noreferrer");
 });
